@@ -219,6 +219,7 @@
   .course-checkout > div { display: grid; gap: 18px; }
   .course-checkout > .button { justify-self: start; }
 }
+.course-purchase { font-family: inherit; line-height: inherit; cursor: pointer; }
 </style><script>
 'use strict';
 // Add the owner's counter ID to activate measurement. Empty means no analytics network requests.
@@ -272,7 +273,7 @@ window.BULAT_CONFIG = Object.freeze({ metrikaId: '' });
             <p>Я тренировался по этой системе последние два года. Сейчас мне 42, в приседе Зерхера я поднимаю 200 кг.</p>
           </div>
           <div class="course-buy">
-            <a class="button orange" href="https://t.me/tribute/app?startapp=s1ffG" target="_blank" rel="noopener">Купить курс за 4 900 ₽</a>
+            <button type="button" class="button orange course-purchase">Купить курс за 4 900 ₽</button>
             <p>Оплата через Tribute. Доступ в закрытом Telegram-канале.</p>
           </div>
         </div>
@@ -339,7 +340,7 @@ window.BULAT_CONFIG = Object.freeze({ metrikaId: '' });
         </ul>
         <div class="course-checkout">
           <div><strong>Три плюс один. Эстетика силы</strong><p>Курс снимает главный вопрос: как тренироваться и быть уверенным, что всё делаешь правильно? Вы освоите три основных упражнения и поймёте, когда добавлять повторения и вес. Правила простые, в них невозможно запутаться. Ни пропуски тренировок, ни командировки не собьют вас с курса. Система впишется даже в самый плотный график.</p></div>
-          <a class="button orange" href="https://t.me/tribute/app?startapp=s1ffG" target="_blank" rel="noopener">Купить курс за 4 900 ₽</a>
+          <button type="button" class="button orange course-purchase">Купить курс за 4 900 ₽</button>
         </div>
       </section>
 
@@ -381,4 +382,11 @@ window.BULAT_CONFIG = Object.freeze({ metrikaId: '' });
 </div><p class="services-contact">Не уверены, что выбрать? Напишите мне в Telegram, разберёмся вместе.</p></div></section>
 <section class="contact-section" id="contact"><div class="wrap contact-inner"><p class="eyebrow">ЗАПИСЬ И ВОПРОСЫ</p><h2>Давайте обсудим<br><em>вашу задачу.</em></h2><p>Напишите, с чем хотите разобраться. Выберем формат,<br>договоримся о времени и оплате.</p><a class="button orange" href="https://t.me/feniksbulat" target="_blank" rel="noopener">Написать мне в Telegram <span aria-hidden="true">↗</span></a><span class="contact-watermark" aria-hidden="true">Ф</span></div></section>
 </main><footer class="wrap footer"><a class="brand" href="#"><span class="brand-mark" aria-hidden="true">ф</span><span>БУЛАТ<br>ФЕНИКС</span></a><span>Питание. Тренировки. Образ жизни.</span><a href="#">Наверх ↑</a><span class="copyright">© 2026 Булат Феникс</span></footer>
+<script id="course-purchase">
+  for (const button of document.querySelectorAll('.course-purchase')) {
+    button.addEventListener('click', () => {
+      window.open('https://t.me/tribute/app?startapp=s1ffG', '_blank', 'noopener');
+    });
+  }
+</script>
 </body></html>
